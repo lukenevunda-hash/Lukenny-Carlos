@@ -1,0 +1,8 @@
+{
+  "name": "Copy of SmartInventory AI - Edição Angola",
+  "description": "Um sistema avançado de gestão de inventário multi-armazém com suporte a Kwanzas (Kz), inteligência artificial para comandos de voz/texto e geração de imagens de produtos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
